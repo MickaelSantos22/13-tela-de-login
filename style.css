@@ -11,12 +11,13 @@ body {
     justify-content: center;
     align-items: center;
     font-family: "Poppins", sans-serif;
+    padding: 20px;
 }
 
 main {
     background-color: #fff;
     min-height: 460px;
-    width: 420px;
+    width: min(420px, 100%);
     padding: 48px;
     display: flex;
     justify-content:center;
